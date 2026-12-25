@@ -6,6 +6,13 @@ class Roastedduck < Formula
   version "2.0.1"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/amirbaron/homebrew-roastedduck/releases/download/v2.0.1"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "e9979d357e031b0c59bcdd288f4f5277c8464bd562725b19fbd4fae0d1b4881c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "f488e3bad274783475f495c8266564e4b7718a5a318522ac7c3abd677d793e3f"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "739f031811b0efc6b1ed9fef334b15de20a94ff4652c86e3c82fcab37425421b"
+  end
+
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :big_sur
