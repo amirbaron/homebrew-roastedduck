@@ -1,7 +1,7 @@
 # roastedDuck Homebrew tap
 
 Install the independently maintained Rust engine with its bundled implementations of
-DuckDB's httpfs, aws, azure, icu, postgres_scanner, fts and vss extensions:
+DuckDB's httpfs, aws, azure, icu, postgres_scanner, fts, vss, excel, avro and quack extensions:
 
 ```sh
 brew install amirbaron/roastedduck/roastedduck
@@ -16,11 +16,10 @@ LOAD postgres;
 LOAD fts;
 ```
 
-No separate extension packages or binary downloads are required. HNSW indexes
-currently require an in-memory database. This public preview targets DuckDB 1.5.6;
-it is not an official DuckDB release.
+No separate extension packages or binary downloads are required. This public preview
+targets DuckDB 2.0.1; it is not an official DuckDB release.
 
-Supported archives: macOS Apple Silicon, Linux x86_64 and Linux arm64 (glibc 2.28+).
+Supported archives: macOS Apple Silicon, Linux x86_64 (with AVX2 and FMA) and Linux arm64 (glibc 2.28+).
 The tap installs the CLI and notices; it does not replace upstream `duckdb`.
 
 - [Project and source](https://github.com/amirbaron/roastedDuck)
